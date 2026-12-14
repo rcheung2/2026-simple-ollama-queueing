@@ -57,7 +57,7 @@ If a dialog box showed up saying your computer needs to restart to finish instal
 Note: a folder named "output" will automatically appear in the same directory as "user-prompts" when the script is run, but you can create it manually if preferred.
 
 3. Run the script: Open another terminal and run "ollama queue script.sh", the same way it was done in Step 1.
-4. Just wait for it to run, and terminate it by clicking the terminal and pressing Ctrl+C when you are finished.
+4. Just wait for it to run, and terminate it by clicking the terminal and holding down Ctrl+C for a bit when you are finished. (you will need to either press Ctrl+C quickly multiple times quckly or hold it down to avoid looping the script again.)
 
 # Other planned scripts
 
