@@ -11,11 +11,16 @@ It does currently lack certain features, such as:
 
 # General Use Instructions (for the main Bash script)
 
-1. Preparing the installation: For a similar experience to my old laptop, install Ubuntu Linux (or something similar enough), install Ollama using instructions on the website, and install the gemma4 model. (you can use any model you want as long as you change the model name within "ollama queue script.sh" within an early code block.
-2. Preparing the prompt txt files: Create a folder called "user-prompts" in the same directory as "(main) ollama queue script.sh" and "ollama_cleanup.py".
-3. Prepare the output folder (may be optional): the "output" folder may automatically appear in the same directory as "user-prompts" when the script is run, but if it does not it may need to be manually created.
-4. Run the script: Open a terminal (using your preferred shortcut) and run "ollama queue script.sh" using your preferred method (typing the location out, clicking and dragging it onto the terminal, etc.)
-5. Just wait for it to run, and terminate it by clicking the terminal and pressing Ctrl+C when you are finished.
+1. Have an operating system, Ollama, and a model installed. The following can provide a similar experience to my old laptop:
+  - Install Ubuntu Linux (or something else that supports both Ollama and Bash scripts)
+  - Install Ollama using the instructions on the website https://ollama.com/download/linux by putting the command under "Install" into a terminal.
+  - Install the gemma4 model. (you can use any model you want as long as you change the model name within "ollama queue script.sh" within an early code block.
+2. Preparing the prompt txt files:
+-   Create a folder called "user-prompts" in the same directory as "(main) ollama queue script.sh" and "ollama_cleanup.py".
+-   Add your prompt files to it. Name them "prompt1.txt", "prompt2.txt", and so on for as many prompts as needed.
+Note: a folder named "output" should automatically appear in the same directory as "user-prompts" when the script is run, but you can create it manually if preferred.
+3. Run the script: Open a terminal (using your preferred shortcut) and run "ollama queue script.sh" using your preferred method (typing the script's location out, clicking and dragging it onto the terminal, etc.)
+4. Just wait for it to run, and terminate it by clicking the terminal and pressing Ctrl+C when you are finished.
 
 # Other planned scripts
 
