@@ -11,6 +11,10 @@ It does currently lack certain features, such as:
 
 # General Use Instructions (for the main Bash script)
 
+Note: You may not encounter this issue because it did not show up during testing, but just in case you need it, you can run the following in a terminal to mark the script as executable before running it. (replace "placeholder.sh" with the actual script you plan to use.)
+
+```chmod u+x "placeholder.sh"```
+
 1. Have an operating system, Ollama, and a model installed. The following can provide a similar experience to my old laptop:
   - Install Ubuntu Linux (or something else that supports both Ollama and Bash scripts)
   - Install Ollama using the instructions on the website https://ollama.com/download/linux by putting the command under "Install" into a terminal.
@@ -42,10 +46,6 @@ python3
 After saving it as a file or downloading it, you can run it by opening a terminal (using your preferred shortcut) and running the script within it using your preferred method. (typing the script's location out, clicking and dragging it onto the terminal, etc.)
 
 After running the above code block, force close the terminal using your preferred method. From my testing, it will likely be stuck in Python where pressing Ctrl+C will not work and just repeatedly return "KeyboardInterrupt" instead.
-
-Note: Before running it, you may need to run the following in a terminal to make the file executable. (replace "install and check.sh" with the actual file path.)
-
-```chmod u+x "install and check.sh"```
 
 2. Preparing the prompt txt files:
 -   Create a folder called "user-prompts" in the same directory as "(main) ollama queue script.sh" and "ollama_cleanup.py".
