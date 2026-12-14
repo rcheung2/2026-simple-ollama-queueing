@@ -14,7 +14,8 @@ It does currently lack certain features, such as:
 1. Have an operating system, Ollama, and a model installed. The following can provide a similar experience to my old laptop:
   - Install Ubuntu Linux (or something else that supports both Ollama and Bash scripts)
   - Install Ollama using the instructions on the website https://ollama.com/download/linux by putting the command under "Install" into a terminal.
-  - Install the gemma4 model. (you can use any model you want as long as you change the model name within "ollama queue script.sh" within an early code block.
+  - Install the gemma4 model. (you can use any model you want as long as you change the model name within "ollama queue script.sh" within the bash script's "ollama_output" function, below the comment saying "this is where the model output goes".
+  - Make sure python3 is installed so that the line calling ollama_cleanup.py will work without returning an error.
 2. Preparing the prompt txt files:
 -   Create a folder called "user-prompts" in the same directory as "(main) ollama queue script.sh" and "ollama_cleanup.py".
 -   Add your prompt files to it. Name them "prompt1.txt", "prompt2.txt", and so on for as many prompts as needed.
