@@ -17,7 +17,7 @@ It does currently lack certain features, such as:
   - Install the gemma4 model. (you can use any model you want as long as you change the model name within "ollama queue script.sh" within the bash script's "ollama_output" function, below the comment saying "this is where the model output goes".
   - Make sure python3 is installed so that the line calling ollama_cleanup.py will work without returning an error. (Ubuntu likely comes with it installed by default. You can test it by typing into a terminal.)
 
-This code block summarizes the terminal lines you may need. (it also exists as "install and check.sh" in this repository.) At the time of writing (2026), it was tested and working.
+This code block summarizes the terminal lines you may need. (it also exists as "install and check python.sh" in this repository.) At the time of writing (2026), it was tested and working.
 
 ```
 #!/usr/bin/env bash
