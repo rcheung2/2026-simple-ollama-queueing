@@ -20,6 +20,7 @@ It does currently lack certain features, such as:
 -   Add your prompt files to it. Name them "prompt1.txt", "prompt2.txt", and so on for as many prompts as needed.
 
 Note: a folder named "output" should automatically appear in the same directory as "user-prompts" when the script is run, but you can create it manually if preferred.
+
 3. Run the script: Open a terminal (using your preferred shortcut) and run "ollama queue script.sh" using your preferred method (typing the script's location out, clicking and dragging it onto the terminal, etc.)
 4. Just wait for it to run, and terminate it by clicking the terminal and pressing Ctrl+C when you are finished.
 
