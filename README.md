@@ -2,7 +2,7 @@
 Simple ollama prompt queueing script(s). These were originally made so I could queue up a bunch of prompts and run them overnight on an old laptop running Ubuntu that could 20 minutes per prompt in certain cases. Posted here for personal reference. Currently I find it to be a fun toy to play with and have not yet found a practical use for it because of the long lead time without substantially better (and possibly worse) output than frontier models provided through the cloud.
 
 Full disclosure: When writing the Bash file itself, there was some AI assistance (more specifically, Microsoft Copilot) and online searching done during this process because I was coming from Python and unfamiliar with Bash scripts. There may have been some asking it to convert pseudocode/Python into Bash, looked at code references, editing outputs manually, or some combination of these.
-- At this point I might have enough reference code to write my own scripts within this project, so some extensions added later on may no longer need AI assistance.
+- At this point I might have enough reference code to write my own scripts within this project, so some extensions added later on may no longer need AI assistance. Trying to edit them myself would be a good exercise in learning Bash scripts and thinking about the overall path a prompt will take through the system.
 
 It does currently lack certain features, such as:
 - Allowing for context to carry over between prompts (relevant for those trying to work with complex tasks within a small context window)
