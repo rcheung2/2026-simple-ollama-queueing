@@ -17,10 +17,16 @@ It does currently lack certain features, such as:
   - Install the gemma4 model. (you can use any model you want as long as you change the model name within "ollama queue script.sh" within the bash script's "ollama_output" function, below the comment saying "this is where the model output goes".
   - Make sure python3 is installed so that the line calling ollama_cleanup.py will work without returning an error. (Ubuntu likely comes with it installed by default. You can test it by typing into a terminal.)
 
-This code block summarizes the terminal lines you may need. (it also exists as "install and check python.sh" in this repository.) At the time of writing (2026), it was tested and working.
+This code block summarizes the terminal lines you may need. (it also exists as "install and check python.sh" in this repository.) At the time of writing (2026), it was tested and working. (note: you will need to provide the root password for it to work)
 
 ```
 #!/usr/bin/env bash
+
+# get everything up to date. modified from source: https://askubuntu.com/questions/733434/one-single-command-to-update-everything-in-ubuntu
+sudo apt update -y && sudo apt upgrade -y && sudo apt full-upgrade -y && sudo apt autoremove -y && sudo apt clean -y && sudo apt autoclean -y
+
+# install curl (it may not be there by default)
+sudo apt install curl -y
 
 # install ollama
 curl -fsSL https://ollama.com/install.sh | sh
@@ -35,7 +41,7 @@ python3
 
 After saving it as a file or downloading it, you can run it by opening a terminal (using your preferred shortcut) and running the script within it using your preferred method. (typing the script's location out, clicking and dragging it onto the terminal, etc.)
 
-After running the above code block, press Ctrl+C to close Python. You can also force close the terminal using your preferred method, but you will need to open it again later for Step 3.
+After running the above code block, force close the terminal using your preferred method. From my testing, it will likely be stuck in Python where pressing Ctrl+C will not work and just repeatedly return "KeyboardInterrupt" instead.
 
 Note: Before running it, you may need to run the following in a terminal to make the file executable. (replace "install and check.sh" with the actual file path.)
 
@@ -47,7 +53,7 @@ Note: Before running it, you may need to run the following in a terminal to make
 
 Note: a folder named "output" should automatically appear in the same directory as "user-prompts" when the script is run, but you can create it manually if preferred.
 
-3. Run the script:  and run "ollama queue script.sh" 
+3. Run the script: Open another terminal and run "ollama queue script.sh", the same way it was done in Step 1.
 4. Just wait for it to run, and terminate it by clicking the terminal and pressing Ctrl+C when you are finished.
 
 # Other planned scripts
