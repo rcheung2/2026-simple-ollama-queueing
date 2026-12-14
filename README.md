@@ -7,3 +7,5 @@ It does lack certain features, such as recursive prompting with putting outputs 
 
 # General Use Instructions
 
+1. Preparing the prompt txt files: Create a folder called "user-prompts" in the same directory as "ollama queue script.sh" and "ollama_cleanup.py".
+2. 
