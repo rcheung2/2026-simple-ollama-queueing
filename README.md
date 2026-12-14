@@ -15,14 +15,39 @@ It does currently lack certain features, such as:
   - Install Ubuntu Linux (or something else that supports both Ollama and Bash scripts)
   - Install Ollama using the instructions on the website https://ollama.com/download/linux by putting the command under "Install" into a terminal.
   - Install the gemma4 model. (you can use any model you want as long as you change the model name within "ollama queue script.sh" within the bash script's "ollama_output" function, below the comment saying "this is where the model output goes".
-  - Make sure python3 is installed so that the line calling ollama_cleanup.py will work without returning an error.
+  - Make sure python3 is installed so that the line calling ollama_cleanup.py will work without returning an error. (Ubuntu likely comes with it installed by default. You can test it by typing into a terminal.)
+
+This code block summarizes the terminal lines you may need. (it also exists as "install and check.sh" in this repository.) At the time of writing (2026), it was tested and working.
+
+```
+#!/usr/bin/env bash
+
+# install ollama
+curl -fsSL https://ollama.com/install.sh | sh
+
+# install the gemma4 model
+ollama pull gemma4
+
+# test python3. After confirming that Python runs, close the terminal manually.
+python3
+
+```
+
+After saving it as a file or downloading it, you can run it by opening a terminal (using your preferred shortcut) and running the script within it using your preferred method. (typing the script's location out, clicking and dragging it onto the terminal, etc.)
+
+After running the above code block, press Ctrl+C to close Python. You can also force close the terminal using your preferred method, but you will need to open it again later for Step 3.
+
+Note: Before running it, you may need to run the following in a terminal to make the file executable. (replace "install and check.sh" with the actual file path.)
+
+```chmod u+x "install and check.sh"```
+
 2. Preparing the prompt txt files:
 -   Create a folder called "user-prompts" in the same directory as "(main) ollama queue script.sh" and "ollama_cleanup.py".
 -   Add your prompt files to it. Name them "prompt1.txt", "prompt2.txt", and so on for as many prompts as needed.
 
 Note: a folder named "output" should automatically appear in the same directory as "user-prompts" when the script is run, but you can create it manually if preferred.
 
-3. Run the script: Open a terminal (using your preferred shortcut) and run "ollama queue script.sh" using your preferred method (typing the script's location out, clicking and dragging it onto the terminal, etc.)
+3. Run the script:  and run "ollama queue script.sh" 
 4. Just wait for it to run, and terminate it by clicking the terminal and pressing Ctrl+C when you are finished.
 
 # Other planned scripts
