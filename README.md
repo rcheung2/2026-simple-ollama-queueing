@@ -8,7 +8,7 @@ It does lack certain features, such as recursive prompting with putting outputs 
 # General Use Instructions
 
 1. Preparing the installation: For a similar experience to my old laptop, install Ubuntu Linux (or something similar enough), install Ollama using instructions on the website, and install the gemma4 model. (you can use any model you want as long as you change the model name within "ollama queue script.sh" within an early code block.
-2. Preparing the prompt txt files: Create a folder called "user-prompts" in the same directory as "ollama queue script.sh" and "ollama_cleanup.py".
+2. Preparing the prompt txt files: Create a folder called "user-prompts" in the same directory as "(main) ollama queue script.sh" and "ollama_cleanup.py".
 3. Prepare the output folder (may be optional): the "output" folder may automatically appear in the same directory as "user-prompts" when the script is run, but if it does not it may need to be manually created.
 4. Run the script: Open a terminal (using your preferred shortcut) and run "ollama queue script.sh" using your preferred method (typing the location out, clicking and dragging it onto the terminal, etc.)
 5. Just wait for it to run, and terminate it by clicking the terminal and pressing Ctrl+C when you are finished.
