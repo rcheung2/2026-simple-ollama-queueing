@@ -23,7 +23,7 @@ args = parser.parse_args()
 file_to_clear = args.filename
 print(file_to_clear)
 
-# function to clear the special characters from ollama outputs
+# function to clear the special characters from ollama outputs, which showed up like this in my testing
 
 def clear_spec_from(file_name):
     file_input = open(file_name, mode = "r", encoding = "utf-8")
@@ -88,4 +88,4 @@ def move_thinking_part(file_name):
 
 clear_spec_from(file_to_clear)
 
-move_thinking_part(file_to_clear) #not necessary for mistral
+move_thinking_part(file_to_clear) # may not be necessary for some models
