@@ -59,6 +59,10 @@ Note: a folder named "output" will automatically appear in the same directory as
 3. Run the script: Open another terminal and run "ollama queue script.sh", the same way it was done in Step 1.
 4. Just wait for it to run, and terminate it by clicking the terminal and holding down Ctrl+C for a bit when you are finished. (you will need to either press Ctrl+C quickly multiple times quckly or hold it down to avoid looping the script again.)
 
+# Other Notes
+
+This was an archived project from a USB drive, and images of Properties windows were added for historical accuracy under archive-time-notes.
+
 # Other planned scripts
 
 TBD
