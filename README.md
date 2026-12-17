@@ -1,5 +1,5 @@
 # 2026-simple-ollama-queueing
-This was an archived project from around August 6 and was originally stored on a USB drive. Images of Properties windows were added for historical accuracy under archive-time-notes.
+This was an archived project from August 2026, and was originally stored on a USB drive. Images of Properties windows were added for historical accuracy under archive-time-notes.
 
 The project consists of simple Ollama prompt queueing script(s). They were originally made so I could queue up a bunch of prompts and run them overnight on an old laptop running Ubuntu that could 20 minutes per prompt in certain cases and are posted here for personal reference. Currently I find it to be a fun toy to play with occasionally, but hardware limits can lead to a long lead time without providing substantially better (and possibly worse) output than frontier models provided through the cloud.
 - There could still be benefits in situations where privacy or offline access is needed for sensitive data, or if cloud model prices increase substantially and no longer provide free plans.
