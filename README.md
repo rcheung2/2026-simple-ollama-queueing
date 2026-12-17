@@ -1,6 +1,9 @@
 # 2026-simple-ollama-queueing
-Simple ollama prompt queueing script(s). These were originally made so I could queue up a bunch of prompts and run them overnight on an old laptop running Ubuntu that could 20 minutes per prompt in certain cases. Posted here for personal reference. Currently I find it to be a fun toy to play with, but hardware limits can lead to a long lead time without substantially better (and possibly worse) output than frontier models provided through the cloud.
+This was an archived project from around August 6 and was stored on a USB drive. Images of Properties windows were added for historical accuracy under archive-time-notes.
+
+The project consists of simple Ollama prompt queueing script(s). They were originally made so I could queue up a bunch of prompts and run them overnight on an old laptop running Ubuntu that could 20 minutes per prompt in certain cases and are posted here for personal reference. Currently I find it to be a fun toy to play with occasionally, but hardware limits can lead to a long lead time without providing substantially better (and possibly worse) output than frontier models provided through the cloud.
 - There could still be benefits in situations where privacy or offline access is needed for sensitive data, or if cloud model prices increase substantially and no longer provide free plans.
+- Having a local model also means that a cloud provider can't change the model without your knowledge, so the experience can be more consistent.
 
 Full disclosure: When writing the Bash file itself, there was some AI assistance (more specifically, Microsoft Copilot) and online searching done during this process because I was coming from Python and unfamiliar with Bash scripts. There may have been some asking it to convert pseudocode/Python into Bash, looked at code references, editing outputs manually, or some combination of these.
 - At this point I might have enough reference code to write my own scripts within this project, so some extensions added later on may no longer need AI assistance. Editing them myself would be a good exercise in learning Bash scripts and thinking about the overall path a prompt will take through the system.
@@ -58,10 +61,6 @@ Note: a folder named "output" will automatically appear in the same directory as
 
 3. Run the script: Open another terminal and run "ollama queue script.sh", the same way it was done in Step 1.
 4. Just wait for it to run, and terminate it by clicking the terminal and holding down Ctrl+C for a bit when you are finished. (you will need to either press Ctrl+C quickly multiple times quckly or hold it down to avoid looping the script again.)
-
-# Other Notes
-
-This was an archived project from a USB drive, and images of Properties windows were added for historical accuracy under archive-time-notes.
 
 # Other planned scripts
 
