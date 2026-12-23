@@ -1,7 +1,7 @@
 # 2026-simple-ollama-queueing
 This was an archived project from August 2026, and was originally stored on a USB drive. Images of Properties windows were added for historical accuracy under archive-time-notes.
 
-The project consists of simple Ollama prompt queueing script(s). They were originally made so I could queue up a bunch of prompts and run them overnight on an old laptop running Ubuntu that could 20 minutes per prompt in certain cases and are posted here for personal reference. Currently I find it to be a fun toy to play with occasionally, but the hardware limits used in this project (e.g. 16GB RAM, CPU only) can lead to a long lead time without providing substantially better (and possibly slightly worse) output than frontier models provided through the cloud.
+The project consists of simple Ollama prompt queueing script(s). They were originally made so I could queue up a bunch of prompts and run them overnight on an old laptop running Ubuntu that could 20 minutes per prompt in certain cases and are posted here for personal reference. By default, it can be a fun toy to play with occasionally, but the hardware limits used in this project (e.g. 16GB RAM, CPU only) can lead to a long lead time compared with frontier models provided through the cloud without providing substantially better outputs.
 - There could still be benefits in situations where privacy or offline access is needed for sensitive data, or if cloud model prices increase substantially and no longer provide free plans.
 - Having a local model also means that a cloud provider can't change the model without your knowledge, so the experience can be more consistent.
 - In cases where smaller models provide good enough output for the use case, using a significantly larger model may be inefficient.
@@ -62,6 +62,22 @@ Note: a folder named "output" will automatically appear in the same directory as
 
 3. Run the script: Open another terminal and run "ollama queue script.sh", the same way it was done in Step 1.
 4. Just wait for it to run, and terminate it by clicking the terminal and holding down Ctrl+C for a bit when you are finished. (you will need to either press Ctrl+C quickly multiple times quckly or hold it down to avoid looping the script again.)
+
+# Fixing the context window issue in CPU-only mode
+
+Update: I experienced a problem with having truncated outputs with long context windows, but there is a fix for that, which I found from Google after trying a few searches.
+
+Run ```sudo systemctl edit ollama```
+
+Add the following
+```
+[Service]
+Environment="OLLAMA_CONTEXT_LENGTH=65536"
+```
+
+Then restart the Ubuntu computer and it should have updated.
+
+You can test it with ```ollama ps``` in a separate terminal while running the model.
 
 # Other planned scripts
 
