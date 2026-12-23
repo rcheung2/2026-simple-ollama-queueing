@@ -65,7 +65,7 @@ Note: a folder named "output" will automatically appear in the same directory as
 
 # Fixing the context window issue in CPU-only mode
 
-Update: I experienced a problem with having truncated outputs with long context windows, but there is a fix for that, which I found from Google after trying a few searches.
+Update: I experienced a problem with having truncated outputs with long context windows, but there is a fix for that which I found from a Google AI Overview after trying a few searches.
 
 Run ```sudo systemctl edit ollama```
 
@@ -75,7 +75,7 @@ Add the following
 Environment="OLLAMA_CONTEXT_LENGTH=65536"
 ```
 
-Then restart the Ubuntu computer and it should have updated.
+Then restart the Ubuntu computer and it should have updated. In my testing, with a simple prompt asking for a long story, it was able to get over 4000 words. (this includes the thinking section)
 
 You can test it with ```ollama ps``` in a separate terminal while running the model.
 
