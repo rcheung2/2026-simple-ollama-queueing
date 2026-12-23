@@ -75,7 +75,7 @@ Add the following
 Environment="OLLAMA_CONTEXT_LENGTH=65536"
 ```
 
-Then restart the Ubuntu computer and it should have updated. In my testing, with a simple prompt asking for a long story, it was able to get over 4000 words. (this includes the thinking section)
+Then restart the Ubuntu computer and it should have updated. In my testing, with a simple prompt asking for a long story, it was able to get over 4000 words, including the thinking section. It would normally get truncated before then if it had the original context window of 4096.
 
 You can test it with ```ollama ps``` in a separate terminal while running the model.
 
